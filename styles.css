@@ -183,6 +183,64 @@ a {
   gap: 0.75rem;
 }
 
+/* Showcase image below hero — full-bleed mobile, constrained desktop */
+.showcase {
+  margin-top: -2.5rem;
+  padding: 0 0 var(--space-4);
+  position: relative;
+  z-index: 1;
+  overflow-x: clip;
+}
+
+.showcase-inner {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: 0;
+}
+
+.showcase-figure {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+}
+
+.showcase-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0;
+  box-shadow: var(--shadow);
+}
+
+@media (min-width: 768px) {
+  .showcase {
+    margin-top: -3.25rem;
+    padding-bottom: var(--space-5);
+  }
+
+  .showcase-inner {
+    width: var(--wrap);
+    max-width: var(--wrap);
+    margin-inline: auto;
+  }
+
+  .showcase-image {
+    border-radius: calc(var(--radius) + 6px);
+  }
+}
+
+@media (min-width: 1100px) {
+  .showcase {
+    margin-top: -4rem;
+  }
+
+  .showcase-image {
+    max-width: 960px;
+    margin-inline: auto;
+  }
+}
+
 /* Buttons */
 .btn {
   display: inline-flex;

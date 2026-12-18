@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Versalo multilingual Shopify storefront</title>
+  <desc id="desc">Illustration of a store dashboard translating product pages into many languages</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b242b"/>
+      <stop offset="55%" stop-color="#12343d"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef5f6"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#041015" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="540" rx="28" fill="url(#bg)"/>
+  <circle cx="120" cy="90" r="90" fill="#2dd4bf" opacity="0.12"/>
+  <circle cx="860" cy="430" r="140" fill="#14b8a6" opacity="0.16"/>
+
+  <!-- Main store window -->
+  <g filter="url(#soft)">
+    <rect x="90" y="78" width="520" height="360" rx="22" fill="url(#panel)"/>
+    <rect x="90" y="78" width="520" height="54" rx="22" fill="#0e2a32"/>
+    <rect x="90" y="110" width="520" height="22" fill="#0e2a32"/>
+    <circle cx="118" cy="105" r="7" fill="#f87171"/>
+    <circle cx="140" cy="105" r="7" fill="#fbbf24"/>
+    <circle cx="162" cy="105" r="7" fill="#34d399"/>
+    <rect x="200" y="96" width="220" height="18" rx="9" fill="#1f4650"/>
+
+    <!-- Product card -->
+    <rect x="122" y="160" width="200" height="230" rx="16" fill="#fff" stroke="#d5e0e4"/>
+    <rect x="138" y="176" width="168" height="110" rx="12" fill="#cce8e4"/>
+    <rect x="158" y="198" width="72" height="72" rx="12" fill="#0d9488" opacity="0.35"/>
+    <path d="M178 248l18-28 14 18 10-12 20 22H178z" fill="#0f766e"/>
+    <rect x="138" y="302" width="120" height="12" rx="6" fill="#0e2a32"/>
+    <rect x="138" y="324" width="88" height="10" rx="5" fill="#94a8af"/>
+    <rect x="138" y="350" width="96" height="22" rx="11" fill="#0d9488"/>
+
+    <!-- Translated copy column -->
+    <rect x="348" y="160" width="230" height="230" rx="16" fill="#fff" stroke="#d5e0e4"/>
+    <rect x="366" y="180" width="110" height="14" rx="7" fill="#0d9488"/>
+    <text x="380" y="191" font-family="Georgia, serif" font-size="11" fill="#fff">ES · FR · DE</text>
+    <rect x="366" y="214" width="190" height="12" rx="6" fill="#0e2a32"/>
+    <rect x="366" y="238" width="160" height="10" rx="5" fill="#94a8af"/>
+    <rect x="366" y="262" width="176" height="10" rx="5" fill="#94a8af"/>
+    <rect x="366" y="286" width="140" height="10" rx="5" fill="#94a8af"/>
+    <rect x="366" y="318" width="190" height="46" rx="12" fill="#e7f5f3"/>
+    <text x="382" y="346" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f766e">30 languages live</text>
+  </g>
+
+  <!-- Floating language chips -->
+  <g filter="url(#soft)">
+    <rect x="650" y="120" width="210" height="300" rx="22" fill="#ffffff" opacity="0.96"/>
+    <text x="678" y="158" font-family="Georgia, serif" font-size="20" fill="#071a1f">Languages</text>
+    <g font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0e2a32">
+      <rect x="678" y="180" width="154" height="36" rx="18" fill="#e7f5f3"/>
+      <text x="698" y="203">English → Español</text>
+      <rect x="678" y="228" width="154" height="36" rx="18" fill="#e7f5f3"/>
+      <text x="698" y="251">English → Français</text>
+      <rect x="678" y="276" width="154" height="36" rx="18" fill="#e7f5f3"/>
+      <text x="698" y="299">English → Deutsch</text>
+      <rect x="678" y="324" width="154" height="36" rx="18" fill="#0d9488"/>
+      <text x="698" y="347" fill="#ffffff">+ 27 more</text>
+    </g>
+  </g>
+</svg>
