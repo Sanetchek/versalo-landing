@@ -129,27 +129,43 @@ a {
   display: none;
 }
 
-/* Hero */
+/* Hero — full-bleed photo background */
 .hero {
   position: relative;
   isolation: isolate;
-  background:
-    radial-gradient(120% 80% at 10% -10%, rgba(45, 212, 191, 0.22), transparent 55%),
-    radial-gradient(90% 70% at 90% 10%, rgba(14, 116, 144, 0.35), transparent 50%),
-    linear-gradient(165deg, var(--ink) 0%, var(--ink-soft) 55%, #12343d 100%);
   color: #fff;
-  padding: clamp(3.5rem, 10vw, 6.5rem) 0 clamp(4rem, 12vw, 7rem);
+  padding: clamp(4rem, 12vw, 7.5rem) 0 clamp(4.5rem, 14vw, 8rem);
   overflow: clip;
+  min-height: min(88vh, 720px);
+  display: flex;
+  align-items: flex-end;
+  background: var(--ink);
 }
 
-.hero-glow {
+.hero-media {
   position: absolute;
-  inset: auto -20% -30% 20%;
-  height: 55%;
-  background: radial-gradient(closest-side, var(--teal-glow), transparent 70%);
-  filter: blur(8px);
+  inset: 0;
   z-index: -1;
   pointer-events: none;
+  background-color: var(--ink);
+  background-image:
+    linear-gradient(
+      105deg,
+      rgba(7, 26, 31, 0.92) 0%,
+      rgba(7, 26, 31, 0.78) 42%,
+      rgba(7, 26, 31, 0.45) 68%,
+      rgba(7, 26, 31, 0.55) 100%
+    ),
+    url("assets/showcase.webp");
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
+}
+
+.hero-inner {
+  position: relative;
+  width: 100%;
+  max-width: 40rem;
 }
 
 .brand-mark {
@@ -159,6 +175,7 @@ a {
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.05;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
 }
 
 .hero h1 {
@@ -168,13 +185,15 @@ a {
   line-height: 1.12;
   letter-spacing: -0.02em;
   max-width: 14ch;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
 }
 
 .hero-lead {
   margin: 0 0 1.75rem;
   max-width: 38rem;
-  color: rgba(255, 255, 255, 0.82);
+  color: rgba(255, 255, 255, 0.88);
   font-size: clamp(1rem, 2.4vw, 1.125rem);
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.4);
 }
 
 .hero-actions {
@@ -183,61 +202,20 @@ a {
   gap: 0.75rem;
 }
 
-/* Showcase image below hero — full-bleed mobile, constrained desktop */
-.showcase {
-  margin-top: -2.5rem;
-  padding: 0 0 var(--space-4);
-  position: relative;
-  z-index: 1;
-  overflow-x: clip;
-}
-
-.showcase-inner {
-  width: 100%;
-  max-width: 100%;
-  margin-inline: 0;
-}
-
-.showcase-figure {
-  margin: 0;
-  width: 100%;
-  max-width: 100%;
-}
-
-.showcase-image {
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 0;
-  box-shadow: var(--shadow);
-}
-
 @media (min-width: 768px) {
-  .showcase {
-    margin-top: -3.25rem;
-    padding-bottom: var(--space-5);
-  }
-
-  .showcase-inner {
-    width: var(--wrap);
-    max-width: var(--wrap);
-    margin-inline: auto;
-  }
-
-  .showcase-image {
-    border-radius: calc(var(--radius) + 6px);
+  .hero-media {
+    background-position: 70% center;
   }
 }
 
 @media (min-width: 1100px) {
-  .showcase {
-    margin-top: -4rem;
+  .hero {
+    align-items: center;
+    min-height: min(92vh, 780px);
   }
 
-  .showcase-image {
-    max-width: 960px;
-    margin-inline: auto;
+  .hero-media {
+    background-position: center right;
   }
 }
 
