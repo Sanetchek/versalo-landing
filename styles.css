@@ -16,7 +16,8 @@
   --shadow: 0 18px 50px rgba(7, 26, 31, 0.12);
   --font: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   --display: Georgia, "Times New Roman", serif;
-  --wrap: min(1120px, calc(100% - 2rem));
+  --gutter: 1.25rem;
+  --wrap: min(1120px, calc(100% - 2 * var(--gutter)));
   --space-1: 0.5rem;
   --space-2: 1rem;
   --space-3: 1.5rem;
@@ -157,7 +158,7 @@ a {
   position: relative;
   isolation: isolate;
   color: #fff;
-  padding: clamp(4rem, 12vw, 7.5rem) 0 clamp(4.5rem, 14vw, 8rem);
+  padding: clamp(4rem, 12vw, 7.5rem) var(--gutter) clamp(4.5rem, 14vw, 8rem);
   overflow: clip;
   min-height: min(88vh, 720px);
   display: flex;
@@ -187,8 +188,10 @@ a {
 
 .hero-inner {
   position: relative;
-  width: 100%;
-  max-width: 40rem;
+  width: min(40rem, 100%);
+  max-width: 100%;
+  margin-inline: 0;
+  box-sizing: border-box;
 }
 
 .brand-mark {
@@ -628,6 +631,10 @@ a {
 
 /* Tablet */
 @media (min-width: 768px) {
+  :root {
+    --gutter: 1.5rem;
+  }
+
   .nav a:not(.nav-cta):nth-child(-n + 2) {
     display: inline;
   }
@@ -651,7 +658,7 @@ a {
 /* Desktop */
 @media (min-width: 1100px) {
   :root {
-    --wrap: min(1120px, calc(100% - 3rem));
+    --wrap: min(1120px, calc(100% - 2 * var(--gutter)));
   }
 
   .hero {
