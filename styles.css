@@ -182,7 +182,7 @@ a {
     ),
     url("assets/showcase.webp");
   background-size: cover;
-  background-position: center right;
+  background-position: center center;
   background-repeat: no-repeat;
 }
 
@@ -228,20 +228,10 @@ a {
   gap: 0.75rem;
 }
 
-@media (min-width: 768px) {
-  .hero-media {
-    background-position: 70% center;
-  }
-}
-
 @media (min-width: 1100px) {
   .hero {
     align-items: center;
     min-height: min(92vh, 780px);
-  }
-
-  .hero-media {
-    background-position: center right;
   }
 }
 
